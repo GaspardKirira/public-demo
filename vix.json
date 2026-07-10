@@ -1,0 +1,23 @@
+{
+  "name": "public-demo",
+  "namespace": "softadastra",
+  "version": "0.1.0",
+  "type": "header-only",
+  "include": "include",
+  "deps": [],
+  "license": "MIT",
+  "description": "A public demo package for testing Softadastra Cloud profiles and contributions.",
+  "keywords": [
+    "cpp",
+    "header-only",
+    "vix",
+    "softadastra-cloud"
+  ],
+  "repository": "https://github.com/GaspardKirira/public-demo",
+  "authors": [
+    {
+      "name": "Gaspard Kirira",
+      "github": "GaspardKirira"
+    }
+  ]
+}
